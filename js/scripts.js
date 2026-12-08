@@ -1,6 +1,6 @@
 document.addEventListener('DOMContentLoaded', function() {
-    // ABOUT PAGE MEDIA CAROUSEL
-    const mediaItems = document.querySelectorAll('.media-display img, .media-display video');
+    // ABOUT PAGE MEDIA CAROUSEL (Supports img, video, and iframe)
+    const mediaItems = document.querySelectorAll('.media-display img, .media-display video, .media-display iframe');
     const thumbnailsContainer = document.querySelector('.thumbnail-nav');
     const dotsContainer = document.querySelector('.pagination-dots');
     const prevArrow = document.querySelector('.prev-arrow');
@@ -29,12 +29,16 @@ document.addEventListener('DOMContentLoaded', function() {
             thumbDiv.classList.add('thumbnail');
             thumbDiv.dataset.index = index;
             const img = document.createElement('img');
-            // Check if the item is a video to use a poster image for the thumbnail
+
+            // Handle thumbnail source based on media type (Video poster, Iframe data-poster, or standard image src)
             if (item.tagName === 'VIDEO') {
                 img.src = item.getAttribute('poster');
+            } else if (item.tagName === 'IFRAME') {
+                img.src = item.dataset.poster;
             } else {
                 img.src = item.src;
             }
+
             img.alt = `Thumbnail ${index + 1}`;
             thumbDiv.appendChild(img);
             thumbnailsContainer.appendChild(thumbDiv);
@@ -67,12 +71,15 @@ document.addEventListener('DOMContentLoaded', function() {
             return;
         }
 
-        // Pause all media and remove active classes
+        // Pause/stop all media and remove active classes
         mediaItems.forEach(item => {
             item.classList.remove('active-media');
             if (item.tagName === 'VIDEO') {
                 item.pause();
                 item.currentTime = 0;
+            } else if (item.tagName === 'IFRAME' && item.contentWindow) {
+                // Send pause command to YouTube iframe via postMessage API
+                item.contentWindow.postMessage('{"event":"command","func":"pauseVideo","args":""}', '*');
             }
         });
         generatedThumbnails.forEach(thumb => thumb.classList.remove('active-thumbnail'));
@@ -92,6 +99,9 @@ document.addEventListener('DOMContentLoaded', function() {
                     console.warn('Carousel video autoplay prevented:', error);
                 });
             }
+        } else if (activeItem.tagName === 'IFRAME' && activeItem.contentWindow) {
+            // Send play command to YouTube iframe via postMessage API
+            activeItem.contentWindow.postMessage('{"event":"command","func":"playVideo","args":""}', '*');
         }
 
         currentIndex = index;
