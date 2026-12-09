@@ -1,177 +1,135 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-        <meta name="description" content="" />
-        <meta name="author" content="" />
-        <title>Meandro | Riley Elwell</title>
-        <!-- Favicon-->
-        <link rel="icon" type="image/x-icon" href="assets/favicon/favicon.ico" />
-        <!-- Font Awesome icons (free version)-->
-        <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
-        <!-- Google fonts-->
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Marvel:ital,wght@0,400;0,700;1,400;1,700&family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
-        <!-- Core theme CSS (includes Bootstrap)-->
-        <link href="css/styles.css" rel="stylesheet" />
-    </head>
-    <body id="page-top" class="project-details-page">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="description" content="" />
+    <meta name="author" content="" />
+    <title>MEANDRO | Riley Elwell</title>
 
-        <!-- Navigation-->
-        <nav class="custom-navbar">
-          <div class="navbar-container">
-            <div class="navbar-brand">
-              <a class="navbar-logo" href="index.html">
-                  <img src="assets/favicon/favicon.ico" alt="Favicon" class="favicon">
-                  Riley Elwell
-              </a>
+    <!-- Favicon-->
+    <link rel="icon" type="image/x-icon" href="assets/favicon/favicon.ico" />
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Google fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400&family=Pixelify+Sans:wght@400..700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Core theme CSS -->
+    <link href="css/styles.css" rel="stylesheet" />
+</head>
+<body id="page-top" class="project-details-page">
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="site-navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-brand">
+                <img src="assets/favicon/favicon.ico" alt="Favicon" class="favicon">
+                Riley Elwell
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Portfolio</a>
+                <a href="other-projects.html" class="active">Other Projects</a>
+                <a href="index.html#about">About</a>
+                <a href="assets/pdfs/RileyElwellCV.pdf" target="_blank">Resume</a>
+                <a href="blog.html">Blog</a>
             </div>
-              <ul class="navbar-menu">
-                    <!-- <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li> -->
-                     <li class="dropdown-toggle">
-                        <!-- <a href="#" id="games-link">Portfolio <img src="assets/icons/caret-down-white.svg" class="arrow-icon-drop"></span></a> -->
-                        <a href="#" id="games-link">Portfolio<span class="arrow-icon-drop">&#9660;</span></a>
-                        <div class="dropdown-full-width" id="games-dropdown">
-                            <div class="games-gallery">
-                                <a href="suboptimal.html" class="game-card">
-                                    <img src="assets/projects/suboptimal/images/SUBOPTIMAL_Shipwreck.webp" alt="SUBOPTIMAL">
-                                    <div class="game-title-overlay">
-                                        <h3>SUBOPTIMAL</h3>
-                                    </div>
-                                </a>
+            <div class="nav-socials">
+                <a href="https://github.com/rileyelwell" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/rileyelwell/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://rileyelwell.itch.io/" target="_blank" title="Itch.io"><i class="fab fa-itch-io"></i></a>
+                <a href="mailto:rileyelwell2@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </nav>
 
-                                <a href="neila.html" class="game-card">
-                                    <img src="assets/projects/neila/images/NeilaPosterVertical.webp" alt="NEILA">
-                                    <div class="game-title-overlay">
-                                        <h3>NEILA</h3>
-                                    </div>
-                                </a>
-                                
-                                <a href="squirrel-bros.html" class="game-card">
-                                    <img src="assets/projects/squirrel-bros/images/about_img2.png" alt="Squirrel Bros">
-                                    <div class="game-title-overlay">
-                                        <h3>Squirrel Bros</h3>
-                                    </div>
-                                </a>
+    <!-- ================= MAIN PAGE CONTAINER ================= -->
+    <div class="page-container">
 
-                                <a href="fps-project.html" class="game-card">
-                                    <img src="assets/projects/fps_project/steinwolf_dualgunview.png" alt="STEINWOLF FPS Prototype">
-                                    <div class="game-title-overlay">
-                                        <h3>STEINWOLF FPS Prototype</h3>
-                                    </div>
-                                </a>
+        <!-- ================= HERO SECTION ================= -->
+        <div class="section-wrapper showcase-wrapper project-hero-wrapper">
+            <div class="content-container">
+                <section class="portfolio-title-section project-hero-section">
+
+                    <!-- Top Header Row -->
+                    <div class="project-hero-header">
+                        <h1 class="project-hero-title">MEANDRO</h1>
+                        <a href="assets/pdfs/MeandroRulebook.pdf" target="_blank" rel="noopener noreferrer" class="steam-card-btn project-hero-btn">
+                            View Rulebook PDF →
+                        </a>
+                    </div>
+
+                    <!-- Hero Grid Layout -->
+                    <div class="project-hero-layout">
+
+                        <!-- Left: Media Carousel -->
+                        <div class="project-hero-media">
+                            <div class="media-carousel" id="aboutMediaCarousel">
+                                <div class="media-display">
+                                    <img src="assets/projects/meandro/MeandroFullBoard.jpg" alt="Game Screenshot 1" class="active-media">
+                                    <img src="assets/projects/meandro/MeandroFullGame.jpg" alt="Game Screenshot 2">
+                                    <img src="assets/projects/meandro/MeandroFullGame2.jpg" alt="Game Screenshot 3">
+                                    <img src="assets/projects/meandro/MeandroBoatCloseup.jpg" alt="Game Screenshot 4">
+                                </div>
+
+                                <!-- Thumbnail Row -->
+                                <div class="thumbnail-nav"></div>
+
+                                <!-- Controls Footer -->
+                                <div class="media-controls-footer">
+                                    <button class="arrow prev-arrow">&#9664;</button>
+                                    <div class="pagination-dots"></div>
+                                    <button class="arrow next-arrow">&#9654;</button>
+                                </div>
                             </div>
                         </div>
-                    </li>
-                    <li class="nav-item"><a class="nav-link" href="other-projects.html">Other Projects</a></li>
-                    <li class="nav-item"><a class="nav-link" href=index.html#about-section>About</a></li>
-                    <li class="nav-item"><a class="nav-link" href="assets/pdfs/RileyElwellCV.pdf" target="_blank">Resume</a></li>
-                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
-              </ul>
-              <div class="navbar-social">
-                  <li><a class="nav-item nav-link py-3 px-0 px-lg-3 rounded btn btn-social mx-1" 
-                      target="_blank" rel="noopener noreferrer" href="https://github.com/rileyelwell"><i class="fab fa-fw fa-github"></i></a></li>
-                    <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded btn btn-social mx-1" 
-                    target="_blank" rel="noopener noreferrer" href="https://rileyelwell.itch.io/"><i class="fab fa-fw fa-itch-io"></i></a></li>
-                  <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded btn btn-social mx-1" 
-                      target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/rileyelwell/"><i class="fab fa-fw fa-linkedin-in"></i></a></li>
-                  <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded btn btn-social mx-1" 
-                      target="_blank" rel="noopener noreferrer" href="mailto:rileyelwell2@gmail.com"><i class="fab fa fa-envelope"></i></a></li></a>
-              </div>
-          </div>
-      </nav>
 
-        <section class="hero-section">
-            <img src="assets/projects/meandro/MeandroFullGame.jpg" alt="Meandro Banner Image" class="hero-image">
-            <div class="hero-content">
-              <h1 class="project-title">Meandro</h1>
-            </div>
-          </section>
+                        <!-- Right: Info Panel (Poster, Description, Role, Metadata, & Jump Tiles) -->
+                        <div class="project-hero-info">
+                            <div class="project-hero-poster">
+                                <img src="assets/projects/meandro/MeandroCinematic.jpg" alt="Meandro Cinematic">
+                            </div>
 
-        <main>
-            <!-- About Section -->
-            <section id="about-content" class="portfolio-title-section">
-              <h1 class="section-title">ABOUT</h1>
-              <div class="about-top-section">
-                <div class="media-carousel" id="aboutMediaCarousel">
-                    <div class="media-display">
-                        <img src="assets/projects/meandro/MeandroFullBoard.jpg" alt="Game Screenshot 1" class="active-media">
-                        <img src="assets/projects/meandro/MeandroFullGame.jpg" alt="Game Screenshot 2">
-                        <img src="assets/projects/meandro/MeandroFullGame2.jpg" alt="Game Screenshot 3">
-                        <img src="assets/projects/meandro/MeandroBoatCloseup.jpg" alt="Game Screenshot 3">
-                    </div>
-                    <div class="media-controls-wrapper">
-                        <button class="arrow prev-arrow">&#9664;</button>
-                        <div class="thumbnail-nav">
-                            <div class="thumbnail active-thumbnail" data-index="0">
-                                <img src="assets/projects/meandro/MeandroFullBoard.jpg" alt="Thumbnail 1">
+                            <p class="project-hero-desc">
+                                Be the first boat to sail onto an ocean tile at the board's edge—by any 'stream' necessary!
+                            </p>
+
+                            <hr class="hero-divider">
+
+                            <div class="hero-role-block">
+                                <h3 class="hero-role-title">Game Designer</h3>
                             </div>
-                            <div class="thumbnail" data-index="1">
-                                <img src="assets/projects/meandro/MeandroFullGame.jpg" alt="Thumbnail 2">
-                            </div>
-                            <div class="thumbnail" data-index="2">
-                                <img src="assets/projects/meandro/MeandroFullGame2.jpg" alt="Thumbnail 3">
-                            </div>
-                            <div class="thumbnail" data-index="3">
-                                <img src="assets/projects/meandro/MeandroBoatCloseup.jpg" alt="Thumbnail 4">
+
+                            <div class="hero-meta-row">
+                                <div class="hero-meta-item">
+                                    <img src="assets/icons/clock_icon_white.svg" alt="Time Icon" class="hero-meta-icon">
+                                    <span class="hero-meta-text">3 Weeks (2024)</span>
+                                </div>
+                                <div class="hero-meta-item">
+                                    <img src="assets/icons/team_icon_white.svg" alt="Team Icon" class="hero-meta-icon">
+                                    <span class="hero-meta-text">Team of 4</span>
+                                </div>
                             </div>
                         </div>
-                        <button class="arrow next-arrow">&#9654;</button>
-                    </div>
 
-                    <div class="pagination-dots"></div>
-                </div>
-
-                <div class="about-description-panel">
-                    <div class="about-description-image-container">
-                      <img src="assets/projects/meandro/MeandroCinematic.jpg" alt="Meandro Cinematic">
                     </div>
-                    <h2>Be the first boat to sail onto an ocean tile at the board's edge—by any 'stream' necessary!</h2>
-                    <div class="project-details-container">
-                        <ul class="project-info-list2">
-                            <li id="about-info-list-item">
-                                <img src="assets/icons/briefcase_icon_white.svg" alt="Designer Icon" class="project-info-icon2">
-                                <p>Game Designer</p>
-                            </li>
-                            <li id="about-info-list-item">
-                                <img src="assets/icons/clock_icon_white.svg" alt="Prototype Icon" class="project-info-icon2">
-                                <p>3 Weeks (2024)</p>
-                            </li>
-                            <li id="about-info-list-item">
-                                <img src="assets/icons/team_icon_white.svg" alt="Person Icon" class="project-info-icon2">
-                                <p>4</p>
-                            </li>
-                            </ul>
-                    </div>
-                    <div class="tags-and-platform">
-                        <div class="tags">
-                            <span class="tag">Board Game</span>
-                            <span class="tag">Social</span>
-                            <span class="tag">Sabotage</span>
-                            <span class="tag">2-4 Players</span>
-                        </div>
-                    </div>
-                </div>
+                </section>
             </div>
+        </div>
 
-                <div class="contribution-container">
-                    <h3 style="text-align: center; font-size: 2em;">My Contributions</h3>
-                    <div class="contribution-section">
-                        <ul class="contribution-list">
-                            <li><img src="assets/icons/tool_icon_white.svg"></i><span>Designed and <span class="keyword">paper prototyped</span> gameplay ideas.</span></li>
-                            <li><img src="assets/icons/blueprint_icon_white.svg"></i>Collaborated with other designers to iterate and implement rules.</span></li>
-                            <li><img src="assets/icons/pencil_icon_white.svg"></i>Wrote the technical rulebook for the game, with several iterations.</span></li>
-                        </ul>
-                    </div>
-                </div>
-            </section>
+        <!-- ================= REFLECTION SECTION ================= -->
+        <div class="section-wrapper project-content-section-alt-wrapper" id="reflectionSection">
+            <div class="content-container">
+                <section class="project-content-section">
+                    <h2>Reflection &amp; Contributions</h2>
 
-            <section id="reflectionSection" class="portfolio-title-section"> <h1 class="section-title">REFLECTION</h1>
-                <div class="project-area-normal">
-                    <div class="project-content-normal">
-                        <div class="project-description-normal">
+                    <div class="fixed-content-row">
+                        <div class="text-content">
+                            <p>
+                                As a game designer on the 4-person team, I designed and <span class="keyword">paper prototyped</span> gameplay ideas, collaborated with fellow designers to iterate and implement rules, and wrote the technical rulebook across several iterations.
+                            </p>
                             <p>
                                 I had a great time in this course! Before this, I had never made a physical board game or considered the process behind it. There's something special about having tangible components to interact with, rather than using a keyboard, mouse, or controller. Here's what I learned:
                             </p>
@@ -187,48 +145,44 @@
                             <p>
                                 Going forward, I'd only make minor tweaks for clarity, particularly with tile placement. Overall, we met all our goals, and I wouldn't change our process of ideation, rapid prototyping, iteration, and playtesting.
                             </p>
-                        </div>
-                          <div class="pdf-viewer-container-2">
-                              <object
-                                data='assets/pdfs/MeandroRulebook.pdf'
-                                class="pdf-viewer"
-                                type="application/pdf"
-                                width="1000"
-                                height="500"
-                              >
-                        
-                                <iframe
-                                  class="pdf-viewer-2"
-                                  src='assets/pdfs/MeandroRulebook.pdf'
-                                  width="1000"
-                                  height="500"
-                                >
-                                <p>This browser does not support PDF!</p>
-                                </iframe>
-                              </object>
-                          </div>
-                    </div>
-                </div>
-            </section>
-        </main>
-        
-        <!-- JS Scripts -->
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-        <script src="js/scripts.js"></script>
 
-        <!-- Footer -->
+                            <div class="blueprint-tiles-grid">
+                                <a href="assets/pdfs/MeandroRulebook.pdf" target="_blank" rel="noopener noreferrer" class="blueprint-tile">
+                                    <img src="assets/icons/pencil_icon_white.svg" alt="Rulebook Icon">
+                                    <span>View Technical Rulebook (PDF) ↗</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="image-content">
+                            <img src="assets/projects/meandro/dmeandro2.jpg" class="development-media-item" alt="Meandro Board Game Table Setup">
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+
+        <!-- ================= SINGLE-LINE FOOTER ================= -->
         <footer class="site-footer">
             <div class="footer-container">
-                <p>&copy; <span id="current-year"></span> Riley Elwell. All rights reserved.</p>
-                <p>Website designed and developed by Riley Elwell using HTML, CSS, and JS.</p>
-                <p>
-                    <a href="mailto:rileyelwell2@gmail.com" class="footer-link">rileyelwell2@gmail.com</a>
-                </p>
-                <div class="footer-social">
-                    <a href="https://github.com/rileyelwell" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
-                    <a href="https://www.linkedin.com/in/rileyelwell/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
+                <div class="footer-left">
+                    <span class="footer-copyright">&copy; <span id="current-year">2026</span> Riley Elwell. All rights reserved.</span>
+                    <span class="footer-divider">&bull;</span>
+                    <span class="footer-credits">Designed &amp; Developed with HTML, CSS &amp; JS</span>
+                </div>
+                <div class="footer-right">
+                    <a href="mailto:rileyelwell2@gmail.com" class="footer-email">rileyelwell2@gmail.com</a>
+                    <div class="footer-socials">
+                        <a href="https://github.com/rileyelwell" target="_blank" rel="noopener" title="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/rileyelwell/" target="_blank" rel="noopener" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://rileyelwell.itch.io/" target="_blank" rel="noopener" title="Itch.io"><i class="fab fa-itch-io"></i></a>
+                    </div>
                 </div>
             </div>
         </footer>
-    </body>
+
+    </div>
+    <!-- Core theme JS -->
+    <script src="js/scripts.js"></script>
+</body>
 </html>
