@@ -162,30 +162,29 @@ body.theme-amber {
 
 .title-separator,
 .steam-stat-item i {
-/*    background-color: var(--accent-color);*/
     color: var(--accent-color);
 }
 
 
-/*body a {
-  color: yellow;
-}*/
-
-
-
-/*.keyword {
-  color: yellow;
-   font-weight: bold; 
+.blog-content a,
+.project-content-section a {
+    color: #65b2ff;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    transition: color 0.2s ease;
 }
 
-.keyword-blue {
-  color: #65B2FF;
-  font-weight: bold;
-}
+    .blog-content a:visited,
+    .project-content-section a:visited {
+        color: #65b2ff;
+    }
 
-.project-links a {
-    margin: 0 10px;
-}*/
+    .blog-content a:hover,
+    .project-content-section a:hover,
+    .blog-content a:focus-visible,
+    .project-content-section a:focus-visible {
+        color: #9ed0ff;
+    }
 
 /* ================= NAVBAR ================= */
 
