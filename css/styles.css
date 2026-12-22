@@ -46,6 +46,10 @@ button, input, select, textarea {
     font-family: var(--font-primary);
 }
 
+.keyword {
+        color: yellow;
+}
+
 /* ================= DEFAULT THEME (CLASSIC STEAM) ================= */
 :root, body.theme-steam {
     --bg-body: #080c10;

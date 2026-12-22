@@ -120,7 +120,7 @@
                             <!-- Quick Contribution Jump Tiles -->
                             <div class="hero-contrib-grid">
                                 <a href="#newSectionWithDropdowns" class="hero-contrib-tile">
-                                    <img src="assets/icons/pencil_icon_white.svg" alt="Prototyping">
+                                    <img src="assets/icons/blueprint_icon_white.svg" alt="Prototyping">
                                     <span>Prototyping</span>
                                 </a>
                                 <a href="#anim-section" class="hero-contrib-tile">
@@ -131,9 +131,9 @@
                                     <img src="assets/icons/ai_icon_white.svg" alt="AI">
                                     <span>Enemy AI</span>
                                 </a>
-                                <a href="#bp-section" class="hero-contrib-tile">
-                                    <img src="assets/icons/blueprint_icon_white.svg" alt="Blueprints">
-                                    <span>Blueprints</span>
+                                <a href="#reflectionSection" class="hero-contrib-tile">
+                                    <img src="assets/icons/pencil_icon_white.svg" alt="Blueprints">
+                                    <span>Reflection</span>
                                 </a>
                             </div>
                         </div>
@@ -478,6 +478,116 @@
                         </div>
                     </div>
 
+                </section>
+            </div>
+        </div>
+
+        <!-- ================= SCIENTIST ENEMY SECTION ================= -->
+        <div class="section-wrapper project-content-section-wrapper" id="ai-section">
+            <div class="content-container">
+                <section class="project-content-section">
+                    <h2>Designing a More Advanced Enemy</h2>
+
+                    <!-- Row 1: Prototype & Weakpoint Design -->
+                    <div class="fixed-content-row animation-row">
+                        <div class="text-content">
+                            <h3>Behavior Tree &amp; Weakpoint Design</h3>
+                            <p>
+                                As the player's captors, Scientists were designed for building <span class="keyword">tension</span> and showcasing <span class="keyword">strength.</span>
+                                Using a <span class="keyword">behavior tree</span> for the first time, I began the design with a slow, menacing walk culminating in a
+                                powerful <span class="keyword">slam attack</span> with knockback.
+                            </p>
+                            <p>
+                                Collaborating with artists, we gave them a <span class="keyword">steam engine weakpoint</span> on their back for significant damage. To make it possible to reach,
+                                I enabled the player to <span class="keyword">stun Scientists with their telekinesis.</span>
+                            </p>
+                        </div>
+
+                        <div class="image-content">
+                            <div class="carousel-container" id="neilaScientistCarousel">
+                                <div class="carousel-track">
+                                    <video class="carousel-slide carousel-video active" controls loop muted playsinline preload="none">
+                                        <source data-src="assets/projects/neila/videos/NeilaScientistPrototype.mp4" type="video/mp4">
+                                        Your browser does not support the video tag.
+                                    </video>
+                                    <img class="carousel-slide" src="assets/projects/neila/images/ScientistBehaviorTree.webp" alt="Scientist Behavior Tree">
+                                </div>
+
+                                <div class="media-controls-wrapper">
+                                    <button class="arrow prev-arrow">&#9664;</button>
+
+                                    <div class="thumbnail-nav">
+                                        <div class="thumbnail active-thumbnail" data-index="0">
+                                            <img src="assets/projects/neila/images/VideoPoster_ProtoScientist.png" alt="Scientist Prototype Thumbnail">
+                                        </div>
+
+                                        <div class="thumbnail" data-index="1">
+                                            <img src="assets/projects/neila/images/ScientistBehaviorTree.webp" alt="Scientist Behavior Tree Thumbnail">
+                                        </div>
+                                    </div>
+
+                                    <button class="arrow next-arrow">&#9654;</button>
+                                </div>
+
+                                <div class="carousel-dots"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <hr class="section-row-divider">
+
+                    <!-- Row 2: Iteration & Beam Attack -->
+                    <div class="fixed-content-row animation-row">
+                        <div class="text-content">
+                            <h3>Iteration &amp; Pull Beam Attack</h3>
+                            <p>
+                                I initially experimented with the weakpoint being the only way to damage the Scientists, and stuns dealt
+                                no direct damage. However, this approach led to overwhelming feedback about <span class="keyword">difficulty and frustration.</span> So,
+                                I revised it to include a <span class="keyword">damaging stun</span> while upgrading the <span class="keyword">weakpoint to be a one-shot.</span>
+                            </p>
+                            <p>
+                                To balance their slow movement with their threat level, I gave them a <span class="keyword">beam attack that pulls the player.</span>
+                                Early playtesting showed that an auto-latching beam was too frustrating. To make it more avoidable,
+                                I designed a version with a <span class="keyword">charge-up period,</span> a moving beam that <span class="keyword">sweeps in a radius</span> towards the player,
+                                and the ability to <span class="keyword">cancel the attack with stuns.</span>
+                            </p>
+                            <div class="blueprint-tiles-grid">
+                                <a href="https://blueprintue.com/render/ed_dupsx/" target="_blank" rel="noopener noreferrer" class="blueprint-tile">
+                                    <img src="assets/icons/blueprint_icon_white.svg" alt="Blueprint Icon">
+                                    <span>View Scientist Actor Blueprint &#x2197;</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="image-content">
+                            <video src="assets/projects/neila/videos/NeilaScientistFinal.mp4" autoplay controls loop muted playsinline loading="lazy" class="development-media-item" alt="Scientist Final Gameplay"></video>
+                        </div>
+                    </div>
+
+                </section>
+            </div>
+        </div>
+
+        <!-- ================= REFLECTION SECTION ================= -->
+        <div class="section-wrapper project-content-section-alt-wrapper" id="reflectionSection">
+            <div class="content-container">
+                <section class="project-content-section">
+                    <h2>Reflection</h2>
+
+                    <div class="fixed-content-row">
+                        <div class="text-content">
+                            <p>
+                                Working with a larger team for a shorter period of time can have its difficulties, but we did a good job of creating a strong core from the beginning that
+                                we stuck with throughout the project. We took feedback in stride and adjusted when needed. I learned a lot of technical knowledge about UE5, behavior trees,
+                                implementing animations, and prototyping blueprints that were readable and usable for other disciplines.
+                            </p>
+                            <p>
+                                However, I also learned a great deal about target
+                                audiences, marketing strategies, conducting playtests, delivering staged builds (pre-alpha, alpha, beta, etc.), and working with project managers. This project
+                                was a great experience and I hope to continue improving it and upon myself going forward.
+                            </p>
+                        </div>
+                    </div>
                 </section>
             </div>
         </div>
