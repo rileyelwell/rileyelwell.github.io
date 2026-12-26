@@ -708,6 +708,30 @@ body.theme-amber {
         opacity: 0.8;
     }
 
+    .hero-contrib-tile i {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 14px;
+        height: 14px;
+        color: #ffffff;
+        font-size: 0.875rem;
+        line-height: 1;
+        opacity: 0.85;
+        transition: color 0.2s ease, opacity 0.2s ease;
+    }
+
+    .hero-contrib-tile:visited i,
+    .hero-contrib-tile:hover i,
+    .hero-contrib-tile:active i,
+    .hero-contrib-tile:focus-visible i {
+        color: #ffffff;
+    }
+
+    .hero-contrib-tile:hover i {
+        opacity: 1;
+    }
+
     .hero-contrib-tile span {
         color: var(--text-main, #c7d5e0);
         font-size: 0.8rem;

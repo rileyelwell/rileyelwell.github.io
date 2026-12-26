@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
     <meta name="description" content="" />
     <meta name="author" content="" />
-    <title>SQUIRREL BROS | Riley Elwell</title>
+    <title>Squirrel Bros | Riley Elwell</title>
 
     <!-- Favicon-->
     <link rel="icon" type="image/x-icon" href="assets/favicon/favicon.ico" />
@@ -30,8 +30,8 @@
                 Riley Elwell
             </a>
             <div class="nav-links">
-                <a href="index.html" class="active">Portfolio</a>
-                <a href="other-projects.html">Other Projects</a>
+                <a href="index.html">Portfolio</a>
+                <a href="other-projects.html" class="active">Other Projects</a>
                 <a href="index.html#about">About</a>
                 <a href="assets/pdfs/RileyElwellCV.pdf" target="_blank">Resume</a>
                 <a href="blog.html">Blog</a>
@@ -55,7 +55,7 @@
 
                     <!-- Top Header Row -->
                     <div class="project-hero-header">
-                        <h1 class="project-hero-title">SQUIRREL BROS</h1>
+                        <h1 class="project-hero-title">Squirrel Bros</h1>
                         <div class="project-links">
                             <a href="https://github.com/rileyelwell/Squirrel-Bros" target="_blank" rel="noopener noreferrer" class="steam-card-btn project-hero-btn">GitHub ↗</a>
                             <a href="https://rileyelwell.itch.io/squirrel-bros" target="_blank" rel="noopener noreferrer" class="steam-card-btn project-hero-btn">Itch.io ↗</a>
@@ -107,31 +107,27 @@
 
                             <div class="hero-meta-row">
                                 <div class="hero-meta-item">
-                                    <img src="assets/icons/clock_icon_white.svg" alt="Time Icon" class="hero-meta-icon">
+                                    <i class="fas fa-clock"></i>
                                     <span class="hero-meta-text">3 Weeks (2024)</span>
                                 </div>
                                 <div class="hero-meta-item">
-                                    <img src="assets/icons/person_icon_white.svg" alt="Team Icon" class="hero-meta-icon">
+                                    <i class="fas fa-user"></i>
                                     <span class="hero-meta-text">Individual</span>
                                 </div>
                             </div>
 
                             <div class="hero-contrib-grid">
                                 <a href="#platforming-section" class="hero-contrib-tile">
-                                    <img src="assets/icons/gear_icon_white.svg" alt="Platforming">
+                                    <i class="fas fa-frog"></i>
                                     <span>Platforming</span>
                                 </a>
-                                <a href="#puzzle-section" class="hero-contrib-tile">
-                                    <img src="assets/icons/team_icon_white.svg" alt="Dual Puzzles">
-                                    <span>Dual Puzzles</span>
+                                <a href="#puzzle-trigger-section" class="hero-contrib-tile">
+                                    <i class="fas fa-gear"></i>
+                                    <span>Systems</span>
                                 </a>
-                                <a href="#trigger-section" class="hero-contrib-tile">
-                                    <img src="assets/icons/tool_icon_white.svg" alt="Trigger System">
-                                    <span>Trigger System</span>
-                                </a>
-                                <a href="#pixel-art-section" class="hero-contrib-tile">
-                                    <img src="assets/icons/pencil_icon_white.svg" alt="Pixel Art">
-                                    <span>Pixel Art</span>
+                                <a href="#challenges-section" class="hero-contrib-tile">
+                                    <i class="fas fa-circle-exclamation"></i>
+                                    <span>Challenges</span>
                                 </a>
                             </div>
                         </div>
@@ -142,7 +138,7 @@
         </div>
 
         <!-- ================= CONCEPTING & TIMELINE SECTION ================= -->
-        <div class="section-wrapper project-content-section-wrapper bg-alt" id="concepting-section">
+        <div class="section-wrapper project-content-section-alt-wrapper" id="concepting-section">
             <div class="content-container">
                 <section class="project-content-section">
                     <h2>Concepting Process &amp; Timeline</h2>
@@ -235,14 +231,16 @@
             </div>
         </div>
 
-        <!-- ================= PUZZLE DESIGN SECTION ================= -->
-        <div class="section-wrapper project-content-section-wrapper bg-alt" id="puzzle-section">
+        <!-- ================= PUZZLE & TRIGGER DESIGN SECTION ================= -->
+        <div class="section-wrapper project-content-section-alt-wrapper" id="puzzle-trigger-section">
             <div class="content-container">
                 <section class="project-content-section">
-                    <h2>Designing Puzzles for Two</h2>
+                    <h2>Puzzles &amp; Trigger Systems</h2>
 
-                    <div class="fixed-content-row">
+                    <!-- Row 1: Designing Puzzles for Two -->
+                    <div class="fixed-content-row animation-row" id="puzzle-section">
                         <div class="text-content">
+                            <h3>Designing Puzzles for Two</h3>
                             <p>
                                 Having this core mechanic of simultaneous control over two squirrels
                                 created unique problem-solving opportunities. I was able to reuse my previously taught features
@@ -259,18 +257,13 @@
                             <video src="assets/projects/squirrel-bros/videos/SquirrelBrosPuzzleDesign.mp4" autoplay loop muted playsinline loading="lazy" class="development-media-item" alt="Puzzle Design Clips"></video>
                         </div>
                     </div>
-                </section>
-            </div>
-        </div>
 
-        <!-- ================= TRIGGER SYSTEM SECTION ================= -->
-        <div class="section-wrapper project-content-section-wrapper" id="trigger-section">
-            <div class="content-container">
-                <section class="project-content-section">
-                    <h2>One System for Triggers</h2>
+                    <hr class="section-row-divider">
 
-                    <div class="fixed-content-row">
+                    <!-- Row 2: One System for Triggers -->
+                    <div class="fixed-content-row animation-row" id="trigger-subsection">
                         <div class="text-content">
+                            <h3>One System for Triggers</h3>
                             <p>
                                 Initially, I designed a checkpoint system to complement the puzzles and enemy encounters, opting for this over
                                 invincibility frames (i-frames) after damage. I soon recognized that I was using separate triggers for checkpoints,
@@ -298,7 +291,7 @@
         </div>
 
         <!-- ================= CHALLENGES & CUT CONTENT SECTION ================= -->
-        <div class="section-wrapper project-content-section-wrapper bg-alt" id="challenges-section">
+        <div class="section-wrapper project-content-section-wrapper" id="challenges-section">
             <div class="content-container">
                 <section class="project-content-section">
                     <h2>Challenges &amp; Cut Content</h2>
@@ -319,43 +312,13 @@
                                 <li><span class="keyword">Throwable Stick:</span> Cut because it added complexity and caused confusion with friendly puzzle squirrels.</li>
                             </ul>
                         </div>
-
-                        <div class="image-content">
-                            <img src="assets/projects/squirrel-bros/images/spider_animation.gif" class="development-media-item" alt="Spider Walk Cycle">
-                        </div>
-                    </div>
-                </section>
-            </div>
-        </div>
-
-        <!-- ================= PIXEL ART SECTION ================= -->
-        <div class="section-wrapper project-content-section-wrapper" id="pixel-art-section">
-            <div class="content-container">
-                <section class="project-content-section">
-                    <h2>Pixel-Art &amp; Aseprite Workflow</h2>
-
-                    <div class="fixed-content-row">
-                        <div class="text-content">
-                            <p>
-                                I love pixel art, and it makes sense for 2D gameplay and a three-week development window.
-                            </p>
-                            <p>
-                                My main process consisted of drawing something simple to start that just represented what I wanted, before iterating several times to find a good
-                                fit. I researched <span class="keyword">color theory and experimented with different palettes</span> too.
-                            </p>
-                            <img src="assets/projects/squirrel-bros/images/squireelheadbrown.png" class="development-media-item" alt="Squirrel Head Pixel Art">
-                        </div>
-
-                        <div class="image-content">
-                            <video src="assets/projects/squirrel-bros/videos/SquirrelBrosPixelArt.mp4" autoplay loop muted playsinline loading="lazy" class="development-media-item" alt="Aseprite Workflow Timelapse"></video>
-                        </div>
                     </div>
                 </section>
             </div>
         </div>
 
         <!-- ================= REFLECTION SECTION ================= -->
-        <div class="section-wrapper project-content-section-wrapper bg-alt" id="reflectionSection">
+        <div class="section-wrapper project-content-section-alt-wrapper" id="reflectionSection">
             <div class="content-container">
                 <section class="project-content-section">
                     <h2>Reflection</h2>
@@ -368,10 +331,6 @@
                                 recording design thoughts, solutions, and media for every major problem. Despite missing audio and more levels, the
                                 project successfully introduced mechanics and built challenging puzzles, serving as a solid tutorial foundation.
                             </p>
-                        </div>
-
-                        <div class="image-content">
-                            <img src="assets/projects/squirrel-bros/images/squirrel_idle_brown.gif" class="development-media-item" alt="Squirrel Idle GIF">
                         </div>
                     </div>
                 </section>
